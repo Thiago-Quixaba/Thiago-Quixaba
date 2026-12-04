@@ -1,7 +1,7 @@
 ### Sobre Mim:
 
-- 🎓 Estudante do terceiro ano de informática para a internet no IFPI.
-- 💻 Atualmente aprendendo Python, JavaScript e Frameworks.
+- 🎓 Tecnico em informática para a internet pelo IFPI.
+- 🎓 Estudante do segundo periodo ADS no IFPI.
 
 ### Contato:
 
